@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7f5ee">
+  <script src="js/appearance.js"></script>
+  <title>Orbita — interaktywny atlas świata</title>
+  <meta name="description" content="Obróć globus 3D i poznaj kraje świata. Odkrywaj Afrykę oraz obie Ameryki dzięki minilekcjom, wykładom i testom z geografii dla klasy ósmej.">
+  <meta property="og:title" content="Orbita — interaktywny atlas świata">
+  <meta property="og:description" content="Interaktywny globus, lekcje i testy z geografii dla klasy ósmej.">
+  <meta property="og:locale" content="pl_PL">
+  <link rel="icon" href="assets/orbita.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/globe/ziemia.webp" as="image" fetchpriority="high">
+  <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/fonts/manrope.css">
+  <link rel="stylesheet" href="assets/fonts/playfair.css">
+  <link rel="stylesheet" href="atlas.css">
+  <script type="module" src="js/app.js"></script>
+  <script type="module" src="js/start.js"></script>
+</head>
+<body>
+  <a class="skip" href="#regiony">Przejdź do regionów</a>
+  <header class="topbar">
+    <div class="wrap bar-inner">
+      <a class="brand" href="#globus" aria-label="Orbita — strona główna"><span class="brand-mark"><img src="assets/orbita.svg" alt="" width="34" height="34"></span><span>Orbita</span></a>
+      <nav class="main-nav" aria-label="Nawigacja główna">
+        <a href="#globus" class="is-current" aria-current="location">Globus</a><a href="#regiony">Regiony</a><a href="#biblioteka">Materiały</a><a href="#testy">Testy</a>
+      </nav>
+      <div class="header-actions">
+        <button class="header-search" id="openSearch" type="button" aria-label="Szukaj kraju"><i data-icon="search"></i><span>Szukaj kraju</span><kbd>/</kbd></button>
+        <button class="theme-switch" id="themeSwitch" type="button" aria-label="Tryb wieczorny" aria-pressed="false" title="Włącz tryb wieczorny"><span class="show-day"><i data-icon="moon"></i></span><span class="show-evening"><i data-icon="sun"></i></span></button>
+        <button class="menu-button icon-button" id="menuToggle" aria-label="Otwórz menu" aria-controls="mobileLinks" aria-expanded="false"><i data-icon="menu"></i></button>
+      </div>
+    </div>
+    <nav id="mobileLinks" class="mobile-links" aria-label="Menu mobilne" hidden><a href="#globus">Globus</a><a href="#regiony">Regiony</a><a href="#biblioteka">Materiały</a><a href="#testy">Testy</a></nav>
+  </header>
+  <main>
+    <section class="hero" id="globus" aria-labelledby="mainTitle">
+      <div class="cover">
+        <canvas class="stars" aria-hidden="true"></canvas>
+        <div class="graticule" aria-hidden="true"></div>
+        <div class="ruler ruler-x" aria-hidden="true"></div><div class="ruler ruler-y" aria-hidden="true"></div>
+        <div class="xhair" aria-hidden="true"><i class="xh-v"></i><i class="xh-h"></i><span class="xh-tag"></span></div>
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="eyebrow hero-label"><i data-icon="globe"></i>Interaktywny atlas świata</div>
+            <h1 id="mainTitle">Świat <em>z orbity.</em></h1>
+            <p>Obróć Ziemię i najedź na wybrany kraj, żeby go poznać. Na telefonie wystarczy dotknięcie.</p>
+            <div class="hero-actions">
+              <button type="button" class="tour-btn" id="tourBtn" aria-pressed="false"><span class="tour-ico" aria-hidden="true"></span><span class="tour-txt">Wycieczka</span><span class="tour-bar" aria-hidden="true"></span></button>
+              <a href="#regiony" class="hero-link">Wybierz szlak<i data-icon="arrow-down"></i></a>
+            </div>
+          </div>
+          <div class="stage-home" id="stageHome">
+            <div class="world-stage" id="worldStage">
+              <div class="planet-system">
+                <div class="orb-object" id="planet">
+                  <div class="compass-ring" aria-hidden="true"></div>
+                  <span class="north-marker" aria-hidden="true">N</span>
+                  <div class="planet-backdrop" aria-hidden="true"></div>
+                  <div class="planet-disc" id="planetDisc" tabindex="0" role="group" aria-label="Interaktywny globus. Obracaj go strzałkami. Klawisze plus i minus zmieniają powiększenie. Naciśnij Enter, aby wybrać kraj na środku globusa.">
+                    <img class="planet-poster" src="assets/globe/ziemia.webp" alt="" fetchpriority="high" width="900" height="900">
+                    <canvas id="earth" aria-hidden="true"></canvas>
+                    <canvas id="microPoints" aria-hidden="true"></canvas>
+                  </div>
+                  <div class="geo-pin" id="geoPin" style="left:70.9%;top:56.2%">
+                    <span class="pin-point" aria-hidden="true"></span><span class="pin-line" aria-hidden="true"></span>
+                    <button type="button" id="pinLabel" class="pin-label" aria-label="Pokaż opis Kenii">Kenia</button>
+                  </div>
+                </div>
+              </div>
+              <div class="globe-hud">
+                <div class="view-position" title="Współrzędne środka globusa"><i data-icon="crosshair"></i><div><span>Środek widoku</span><strong id="viewCoordinates">9° N · 13° E</strong></div></div>
+                <div class="globe-tools" role="group" aria-label="Sterowanie globusem">
+                  <button id="zoomOut" aria-label="Pomniejsz globus" title="Pomniejsz" disabled><i data-icon="minus"></i></button>
+                  <button id="zoomIn" aria-label="Powiększ globus" title="Powiększ"><i data-icon="plus"></i></button>
+                  <span class="tool-divider"></span>
+                  <button id="resetView" class="expanded-only" aria-label="Przywróć początkowy widok" title="Przywróć początkowy widok"><i data-icon="globe"></i></button>
+                  <button id="spin" aria-label="Włącz automatyczny obrót" aria-pressed="false" title="Włącz automatyczny obrót"><i data-icon="rotate"></i></button>
+                </div>
+              </div>
+              <p class="visually-hidden" id="announcedCountry" role="status"></p>
+            </div>
+            <aside class="country-peek" id="countryPeek" aria-label="Wskazany kraj" hidden></aside>
+          </div>
+        </div>
+        <a class="scroll-cue" href="#regiony" aria-label="Przewiń w dół"><span class="mouse"></span>Przewiń</a>
+        <div class="cover-log">
+          <span class="log-label"><i data-icon="pin"></i>Wskaż na globusie</span>
+          <div class="destinations" role="group" aria-label="Wskaż kraj na globusie">
+            <button type="button" data-destination="KEN" aria-pressed="false" disabled>Kenia<i data-icon="arrow-ne"></i></button>
+            <button type="button" data-destination="PER" aria-pressed="false" disabled>Peru<i data-icon="arrow-ne"></i></button>
+            <button type="button" data-destination="BRA" aria-pressed="false" disabled>Brazylia<i data-icon="arrow-ne"></i></button>
+          </div>
+          <button type="button" data-destination="MAR" aria-pressed="false" disabled hidden>Maroko</button><button type="button" data-destination="EGY" aria-pressed="false" disabled hidden>Egipt</button><button type="button" data-destination="ARG" aria-pressed="false" disabled hidden>Argentyna</button><button type="button" data-destination="USA" aria-pressed="false" disabled hidden>USA</button>
+          <div class="scale-bar" aria-hidden="true"><span class="scale-line"></span><span class="scale-text">0 · 1000 · 2000 km</span></div>
+        </div>
+      </div>
+    </section>
+    <div class="ticker" aria-hidden="true"><div class="ticker-track"><span><b>Nairobi</b>1° S · 37° E</span><span><b>Lima</b>12° S · 77° W</span><span><b>Brasília</b>16° S · 48° W</span><span><b>Warszawa</b>52° N · 21° E</span><span><b>Kair</b>30° N · 31° E</span><span><b>Buenos Aires</b>35° S · 58° W</span><span><b>Waszyngton</b>39° N · 77° W</span><span><b>Rabat</b>34° N · 7° W</span><span><b>Quito</b>0° · 79° W</span><span><b>Nairobi</b>1° S · 37° E</span><span><b>Lima</b>12° S · 77° W</span><span><b>Brasília</b>16° S · 48° W</span><span><b>Warszawa</b>52° N · 21° E</span><span><b>Kair</b>30° N · 31° E</span><span><b>Buenos Aires</b>35° S · 58° W</span><span><b>Waszyngton</b>39° N · 77° W</span><span><b>Rabat</b>34° N · 7° W</span><span><b>Quito</b>0° · 79° W</span></div></div>
+    <section class="atlas-strip" aria-label="Orbita w liczbach">
+      <div class="wrap strip-grid">
+        <dl class="strip-stats">
+          <div><dt>kraje i terytoria</dt><dd>250</dd></div>
+          <div><dt>szlaki geograficzne</dt><dd>3</dd></div>
+          <div><dt>materiały do nauki</dt><dd>16</dd></div>
+        </dl>
+        <figure class="fact-card" id="factCard" aria-live="polite">
+          <div class="fact-head"><span class="fact-kicker"><i data-icon="compass"></i>Czy wiesz, że…</span><span class="fact-coord" id="factCoord">32° S · 70° W</span></div>
+          <blockquote id="factText">Aconcagua w Andach (6961 m n.p.m.) to najwyższy szczyt obu Ameryk.</blockquote>
+          <div class="fact-foot"><div class="fact-dots" id="factDots" aria-hidden="true"></div><div class="fact-nav"><button type="button" id="factPrev" aria-label="Poprzednia ciekawostka">‹</button><button type="button" id="factNext" aria-label="Następna ciekawostka">›</button></div></div>
+        </figure>
+      </div>
+    </section>
+    <section class="region-section" id="regiony" aria-labelledby="regionTitle">
+      <div class="wrap">
+        <div class="section-intro">
+          <div><div class="eyebrow section-label"><span class="small-line"></span>Szlaki geograficzne</div><h2 id="regionTitle">Wybierz kierunek.</h2></div>
+          <p>Jak żyje się u stóp Andów, na kenijskiej sawannie i nad Amazonką? Wybierz szlak, żeby to sprawdzić.</p>
+        </div>
+        <div class="region-grid" id="regionCards">
+          <button type="button" class="region-card" data-route="africa" aria-label="Otwórz szlak: Afryka">
+            <span class="region-photo"><img src="assets/regions/sahara.webp" alt="Wydmy Erg Chebbi w Maroku w wieczornym świetle" width="1088" height="680"><span class="photo-loc"><i data-icon="pin"></i>Erg Chebbi, Maroko</span></span>
+            <span class="region-bottom"><span class="region-words"><strong>Afryka</strong><small>Od Sahary po sawanny Kenii</small><span class="region-more">54 państwa · Sahara, Sahel, Kotlina Konga</span></span><span class="card-open"><i data-icon="arrow-ne"></i></span></span>
+          </button>
+          <button type="button" class="region-card" data-route="west" aria-label="Otwórz szlak: Zachód Ameryk">
+            <span class="region-photo"><img src="assets/regions/andes.webp" alt="Granitowy masyw Fitz Roy w patagońskich Andach" width="1088" height="680"><span class="photo-loc"><i data-icon="pin"></i>Fitz Roy, Patagonia</span></span>
+            <span class="region-bottom"><span class="region-words"><strong>Zachód Ameryk</strong><small>Od Gór Skalistych po Andy</small><span class="region-more">Góry Skaliste, Sierra Nevada, Andy · Aconcagua 6961 m</span></span><span class="card-open"><i data-icon="arrow-ne"></i></span></span>
+          </button>
+          <button type="button" class="region-card" data-route="east" aria-label="Otwórz szlak: Wschód Ameryk">
+            <span class="region-photo"><img src="assets/regions/amazon.webp" alt="Zakole rzeki wśród zielonych lasów Amazonii w Brazylii" width="1088" height="680"><span class="photo-loc"><i data-icon="pin"></i>Amazonia, Brazylia</span></span>
+            <span class="region-bottom"><span class="region-words"><strong>Wschód Ameryk</strong><small>Od wybrzeży USA po Amazonię</small><span class="region-more">Wielkie Równiny, Appalachy, dorzecze Amazonki</span></span><span class="card-open"><i data-icon="arrow-ne"></i></span></span>
+          </button>
+        </div>
+      </div>
+    </section>
+    <section class="learning-section" id="biblioteka" aria-labelledby="learnTitle">
+      <div class="wrap library-layout">
+        <div class="library-rail">
+          <div class="eyebrow section-label"><span class="small-line"></span>Geografia · klasa ósma</div>
+          <h2 id="learnTitle">Biblioteka <em>wiedzy.</em></h2>
+          <p>Minilekcje, wykłady i testy do działów o Afryce i obu Amerykach w podręczniku <cite>Geografia bez tajemnic</cite>.</p>
+          <div class="rail-fields">
+            <label for="bookFilter" class="field-label">Dział podręcznika</label>
+            <div class="chapter-filter"><i data-icon="layers"></i><select id="bookFilter"><option value="all">Wszystkie działy</option><option value="africa">Afryka</option><option value="north">Ameryka Północna</option><option value="south">Ameryka Południowa</option></select><i data-icon="chevron-down"></i></div>
+            <label for="materialQuery" class="field-label">Szukaj w materiałach</label>
+            <div class="catalog-search"><i data-icon="search"></i><input id="materialQuery" type="search" placeholder="Wpisz temat, np. Sahel" autocomplete="off"></div>
+          </div>
+        </div>
+        <div class="catalog">
+          <div class="type-tabs" role="group" aria-label="Rodzaj materiału"><button data-kind="all" aria-pressed="true" class="active">Wszystko</button><button data-kind="lesson" aria-pressed="false">Minilekcje</button><button data-kind="lecture" aria-pressed="false">Wykłady</button><button data-kind="quiz" aria-pressed="false">Testy</button></div>
+          <div class="filter-status"><span id="materialCount" role="status"></span><button type="button" class="reset-filters" id="resetFilters" hidden>Wyczyść filtry</button></div>
+          <div class="material-grid" id="materialGrid"></div>
+          <button class="more-materials" id="showMore" hidden>Pokaż więcej materiałów</button>
+          <noscript><p>Włącz JavaScript, aby obracać globus i korzystać z lekcji oraz testów.</p></noscript>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap footer-inner"><a class="brand" href="#globus"><span class="brand-mark"><img src="assets/orbita.svg" width="28" height="28" alt=""></span><span>Orbita</span></a><span class="footer-sub">Atlas geograficzny dla klasy ósmej</span><div class="footer-actions"><button class="footer-source" id="openCredits"><i data-icon="info"></i>Źródła i autorzy</button><button type="button" class="share-button" id="openShare"><i data-icon="share"></i>Udostępnij atlas</button></div></div>
+    <dl class="wrap footer-authors" aria-label="Twórcy Orbity">
+      <div><dt>Projekt i wykonanie całej strony</dt><dd>Velychko Tymofii</dd></div>
+      <div><dt>Pomysły i pomoc przy projektowaniu</dt><dd>Artem Skopintcev</dd></div>
+    </dl>
+  </footer>
+  <dialog class="explorer-dialog" id="explorerDialog" aria-labelledby="explorerTitle">
+    <div class="explorer">
+      <div class="explorer-top"><span class="brand"><span class="brand-mark"><img src="assets/orbita.svg" width="28" height="28" alt=""></span><span>Orbita</span></span><button class="dark-close" data-close="explorerDialog" aria-label="Zamknij globus"><i data-icon="x"></i></button></div>
+      <div class="explorer-body"><div class="explorer-details">
+        <div class="eyebrow hero-label"><span class="small-line"></span>Atlas świata</div>
+        <h2 id="explorerTitle">Globus 3D</h2>
+        <button type="button" id="explorerSearch" class="explorer-search"><i data-icon="search"></i>Znajdź kraj lub terytorium</button>
+      </div><div id="expandedStage" class="expanded-stage"></div>
+      <div id="explorerCountry" class="explorer-country"></div></div>
+    </div>
+  </dialog>
+  <dialog class="search-dialog paper-dialog" id="searchDialog" aria-labelledby="searchTitle">
+    <div class="dialog-pad">
+      <div class="modal-heading"><h2 id="searchTitle">Znajdź kraj</h2><button class="light-close" data-close="searchDialog" aria-label="Zamknij wyszukiwanie"><i data-icon="x"></i></button></div>
+      <label class="search-field"><i data-icon="search"></i><input id="countryQuery" type="search" placeholder="Nazwa kraju, stolica lub kod…" autocomplete="off" aria-label="Nazwa kraju, stolica lub kod"></label>
+      <div class="results-label" id="searchMeta" aria-live="polite"></div><div class="search-list" id="searchList"></div>
+    </div>
+  </dialog>
+  <dialog id="materialDialog" class="paper-dialog material-dialog" aria-label="Materiały geograficzne"><div id="materialContent"></div></dialog>
+  <dialog id="creditsDialog" class="paper-dialog credits-dialog" aria-labelledby="creditsTitle">
+    <div class="dialog-pad">
+      <div class="modal-heading"><h2 id="creditsTitle">Źródła i autorzy</h2><button class="light-close" data-close="creditsDialog" aria-label="Zamknij okno"><i data-icon="x"></i></button></div>
+      <section class="creator-note" aria-labelledby="creatorsTitle">
+        <h3 id="creatorsTitle">Twórcy Orbity</h3>
+        <p><strong>Velychko Tymofii</strong> stworzył całą stronę.</p>
+        <p><strong>Artem Skopintcev</strong> dzielił się pomysłami i pomagał w projektowaniu jej wyglądu.</p>
+      </section>
+      <div id="creditsContent" class="reading-body"></div>
+    </div>
+  </dialog>
+  <dialog class="paper-dialog share-dialog" id="shareDialog" aria-labelledby="shareTitle">
+    <div class="dialog-pad">
+      <div class="modal-heading"><h2 id="shareTitle">Udostępnij atlas</h2><button class="light-close" data-close="shareDialog" aria-label="Zamknij"><i data-icon="x"></i></button></div>
+      <label class="share-address" for="shareURL">Adres atlasu</label>
+      <div class="share-controls"><input type="url" id="shareURL" readonly><button type="button" class="primary-light" id="copyLink"><i data-icon="copy"></i>Kopiuj link</button></div>
+      <p class="share-status" role="status" id="shareStatus"></p>
+    </div>
+  </dialog>
+</body>
+</html>
