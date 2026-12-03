@@ -1,0 +1,1263 @@
+[
+  {
+    "id": "africa-belts",
+    "region": "africa",
+    "kind": "lecture",
+    "minutes": 5,
+    "book": "III.1",
+    "title": {
+      "pl": "Od lasów Kotliny Konga po piaski Sahary"
+    },
+    "summary": {
+      "pl": "Dlaczego w Kotlinie Konga rośnie gęsty las, a dalej na północ trawy ustępują nagiej skale i piaskowi?"
+    },
+    "sections": [
+      {
+        "title": {
+          "pl": "Afryka na czterech półkulach"
+        },
+        "body": {
+          "pl": "Znajdź Gabon na atlantyckim wybrzeżu Afryki. Przecina go równik. Dalej na zachód południk zerowy przecina Ghanę. Afryka rozciąga się więc na wszystkich czterech półkulach. W pobliżu równika Słońce przez cały rok wznosi się wysoko. Silne ogrzewanie powierzchni sprzyja unoszeniu się wilgotnego powietrza i tworzeniu chmur deszczowych. Po obu stronach równika układ stref jest zbliżony, choć góry i oddalenie od oceanu miejscami go zaburzają."
+        }
+      },
+      {
+        "title": {
+          "pl": "Wilgotny las i czerwona ziemia"
+        },
+        "body": {
+          "pl": "W Kotlinie Konga ciepło i częste opady sprzyjają wilgotnym lasom równikowym. Woda przesączająca się przez glebę wypłukuje część składników mineralnych. Związki żelaza nadają tamtejszym glebom ferralitowym czerwone i żółte odcienie. Bujny las może więc rosnąć na glebie ubogiej w dostępne składniki pokarmowe. Duża ich część krąży w żywych roślinach i w szybko rozkładających się szczątkach."
+        }
+      },
+      {
+        "title": {
+          "pl": "Sawanna w dwóch porach roku"
+        },
+        "body": {
+          "pl": "Dalej od równika coraz wyraźniej zaznacza się pora sucha. Na sawannie trawy zielenieją po deszczu, a w krajobrazie pojawiają się rozproszone drzewa. Typowe są tu gleby czerwonobrunatne. W północnej Nigerii deszcze przypadają przede wszystkim na lato, gdy pas intensywnych opadów przesuwa się ku północy."
+        }
+      },
+      {
+        "title": {
+          "pl": "Pustynia i śródziemnomorskie wybrzeże"
+        },
+        "body": {
+          "pl": "Na Saharze suche, opadające powietrze ogranicza rozwój chmur. Roślin jest mało, dlatego w glebach pustynnych powstaje niewiele próchnicy. Po drugiej stronie pustyni, na północnym wybrzeżu Afryki, deszcze częściej przypadają na chłodniejszą część roku, a lato jest suche. Rosną tam m.in. zimozielone krzewy o twardych liściach."
+        }
+      },
+      {
+        "title": {
+          "pl": "Rozpoznaj krajobraz"
+        },
+        "body": {
+          "pl": "Trawy sięgają pasa, w oddali widać pojedyncze drzewa, a przez kilka miesięcy w roku prawie nie pada. Jaki to krajobraz? Taki opis pasuje do sawanny. Przy rozpoznawaniu krajobrazu warto porównać opis roślinności z rocznym rozkładem opadów i rodzajem gleby."
+        }
+      }
+    ],
+    "questions": [],
+    "sources": [
+      {
+        "label": "EDURANGA · Geografia bez tajemnic, klasa 8",
+        "url": "https://naukazdalna.eduranga.pl/podrecznik/geografia-bez-tajemnic-klasa-8/"
+      },
+      {
+        "label": "ZPE · Strefy klimatu i roślinności Afryki",
+        "url": "https://zpe.gov.pl/a/afryka---strefowosc-klimatyczna-roslinna-i-glebowa/DaMi72Fls"
+      },
+      {
+        "label": "NOAA · Pory deszczowe w Afryce Zachodniej",
+        "url": "https://www.noaa.gov/jetstream/tropical/convergence-zone"
+      },
+      {
+        "label": "National Geographic · Krajobrazy Afryki",
+        "url": "https://education.nationalgeographic.org/resource/africa-physical-geography/"
+      }
+    ]
+  },
+  {
+    "id": "africa-sahel",
+    "region": "africa",
+    "kind": "lesson",
+    "minutes": 3,
+    "book": "III.2",
+    "title": {
+      "pl": "Sahel w rytmie deszczu"
+    },
+    "summary": {
+      "pl": "Jedna pora deszczowa wyznacza terminy siewu i wędrówek ze stadami."
+    },
+    "sections": [
+      {
+        "title": {
+          "pl": "Dlaczego pasterze wędrują ze stadami?"
+        },
+        "body": {
+          "pl": "Sahel to półsuchy pas wzdłuż południowego skraju Sahary. Gdy latem nadchodzą deszcze, na północy pasa wyrastają trawy. Część pasterzy prowadzi tam stada, a z nadejściem suszy wraca bliżej stałych źródeł wody. Taka sezonowa wędrówka pozwala korzystać z pastwisk wtedy, gdy jest na nich pasza. Na wilgotniejszych obszarach rolnicy uprawiają m.in. proso i sorgo."
+        }
+      },
+      {
+        "title": {
+          "pl": "Jak znika żyzna warstwa?"
+        },
+        "body": {
+          "pl": "Długotrwała susza osłabia rośliny. Gdy liczne stada wyjadają rośliny na jednym pastwisku albo ludzie wycinają drzewa na opał, gleba traci osłonę. Wiatr łatwiej wywiewa wtedy jej drobne cząstki, a woda deszczowa je wymywa. Z czasem coraz trudniej uprawiać tam rośliny i wypasać zwierzęta. Tak może przebiegać pustynnienie, nawet daleko od wydm Sahary."
+        }
+      },
+      {
+        "title": {
+          "pl": "Kto potrzebuje przejścia?"
+        },
+        "body": {
+          "pl": "Wyobraź sobie pole na trasie, którą pasterze prowadzą zwierzęta do wodopoju. Rolnik chce chronić zbiory, a pasterz musi napoić zwierzęta. Uzgodniony korytarz dla stad pozwala pogodzić te potrzeby. Odrastające na polach drzewa warto chronić, ponieważ osłaniają glebę przed wiatrem."
+        }
+      }
+    ],
+    "questions": [],
+    "sources": [
+      {
+        "label": "EDURANGA · Geografia bez tajemnic, klasa 8",
+        "url": "https://naukazdalna.eduranga.pl/podrecznik/geografia-bez-tajemnic-klasa-8/"
+      },
+      {
+        "label": "FAO · Pasterstwo w Afryce Zachodniej i Środkowej",
+        "url": "https://www.fao.org/pastoralist-knowledge-hub/pastoralist-networks/regional-networks/west-and-central-africa/en"
+      },
+      {
+        "label": "USGS · Użytkowanie ziemi w Sahelu",
+        "url": "https://www.usgs.gov/publications/land-use-change-and-climate-smart-agriculture-sahel"
+      }
+    ]
+  },
+  {
+    "id": "africa-food",
+    "region": "africa",
+    "kind": "lesson",
+    "minutes": 3,
+    "book": "III.3",
+    "title": {
+      "pl": "Między zbiorem a posiłkiem"
+    },
+    "summary": {
+      "pl": "Dlaczego nawet pełny targ nie gwarantuje każdej rodzinie odpowiedniego posiłku?"
+    },
+    "sections": [
+      {
+        "title": {
+          "pl": "Trzy pytania o posiłek"
+        },
+        "body": {
+          "pl": "Czy w okolicy jest jedzenie? Czy rodzina może je kupić lub sama wyprodukować? Czy dieta przez cały rok dostarcza energii i potrzebnych składników odżywczych? Te pytania pomagają ocenić bezpieczeństwo żywnościowe. Sytuacja może się znacznie różnić między państwami Afryki, a nawet między gospodarstwami w tej samej miejscowości."
+        }
+      },
+      {
+        "title": {
+          "pl": "Kiedy ceny rosną"
+        },
+        "body": {
+          "pl": "Wyobraź sobie miasteczko, do którego ciężarówki przestały dojeżdżać z powodu walk. Nawet jeśli w innej części kraju rolnicy mają zapasy zboża, na miejscowy targ trafi go mniej. Jego cena może wtedy wzrosnąć. Rodzinę o niskim dochodzie stać wtedy na mniej posiłków. Susza z kolei może zmniejszyć zbiory, a przez to obniżyć dochody rolników."
+        }
+      },
+      {
+        "title": {
+          "pl": "Dobierz rozwiązanie do przyczyny"
+        },
+        "body": {
+          "pl": "Gdy na targu jest żywność, lecz ludzi na nią nie stać, przydatne mogą być bony lub wsparcie pieniężne. Gdy żywności brakuje, bo ustały dostawy, trzeba umożliwić bezpieczny transport żywności. Nawet jeśli posiłki dostarczają wystarczająco dużo energii, mało urozmaicona dieta może prowadzić do niedoboru witamin lub składników mineralnych."
+        }
+      }
+    ],
+    "questions": [],
+    "sources": [
+      {
+        "label": "EDURANGA · Geografia bez tajemnic, klasa 8",
+        "url": "https://naukazdalna.eduranga.pl/podrecznik/geografia-bez-tajemnic-klasa-8/"
+      },
+      {
+        "label": "Światowy Program Żywnościowy · Sytuacja w środkowym Sahelu",
+        "url": "https://www.wfp.org/emergencies/sahel-emergency"
+      },
+      {
+        "label": "Światowy Program Żywnościowy · Dostęp do zróżnicowanej diety",
+        "url": "https://www.wfp.org/publications/fng-western-africa"
+      }
+    ]
+  },
+  {
+    "id": "africa-kenya",
+    "region": "africa",
+    "kind": "lesson",
+    "minutes": 3,
+    "book": "IV.2",
+    "title": {
+      "pl": "Co zostaje w Kenii po safari?"
+    },
+    "summary": {
+      "pl": "Porównaj wycieczkę na sawannę z pobytem nad Oceanem Indyjskim i prześledź drogę pieniędzy turysty."
+    },
+    "sections": [
+      {
+        "title": {
+          "pl": "Dwa kierunki z Nairobi"
+        },
+        "body": {
+          "pl": "W rezerwacie Masai Mara turyści obserwują na sawannie m.in. zebry i gnu. Na południowo-wschodnim wybrzeżu Kenii przyciągają ich plaże i rafy Oceanu Indyjskiego. To odmienne walory jednego kraju. Zwierzęta potrzebują również terenów poza rezerwatem, w tym szlaków łączących pastwiska."
+        }
+      },
+      {
+        "title": {
+          "pl": "Za co płaci odwiedzający?"
+        },
+        "body": {
+          "pl": "Opłata za wstęp może finansować ochronę przyrody. Dzięki wydatkom turystów zarabiają przewodnicy, kierowcy, osoby wynajmujące pokoje i dostawcy żywności. Więcej pieniędzy zostaje w okolicy, jeśli hotel zatrudnia miejscowych pracowników i kupuje żywność od okolicznych rolników."
+        }
+      },
+      {
+        "title": {
+          "pl": "Gdy na sawannie pojawia się tłok"
+        },
+        "body": {
+          "pl": "Zbyt wiele samochodów wokół jednego zwierzęcia może utrudnić mu spokojne żerowanie. Rozbudowa bazy noclegowej może też zwiększyć zużycie wody. Zarządcy rezerwatu mogą ograniczyć liczbę pojazdów przy stadzie i wspólnie z mieszkańcami ustalić zasady ochrony przyrody."
+        }
+      }
+    ],
+    "questions": [],
+    "sources": [
+      {
+        "label": "EDURANGA · Geografia bez tajemnic, klasa 8",
+        "url": "https://naukazdalna.eduranga.pl/podrecznik/geografia-bez-tajemnic-klasa-8/"
+      },
+      {
+        "label": "ZPE · Walory turystyczne Kenii",
+        "url": "https://zpe.gov.pl/watek/LPV6e89ez3/122/b/11-walory-turystyczne-kenii/PNoxjcrcw"
+      },
+      {
+        "label": "USAID · Ochrona krajobrazu Masai Mara i udział mieszkańców",
+        "url": "https://masaimara.ke/wp-content/uploads/2025/02/Conservation-of-the-Maasai-Mara-2024_0.pdf"
+      }
+    ]
+  },
+  {
+    "id": "africa-economy",
+    "region": "africa",
+    "kind": "lecture",
+    "minutes": 5,
+    "book": "IV.3",
+    "title": {
+      "pl": "Maroko i Rwanda na dwóch mapach"
+    },
+    "summary": {
+      "pl": "Na jednej mapie zaznacz port, fabryki i rynek zbytu. Na drugiej wyobraź sobie sieć połączeń potrzebną do załatwienia sprawy online."
+    },
+    "sections": [
+      {
+        "title": {
+          "pl": "Port blisko europejskich odbiorców"
+        },
+        "body": {
+          "pl": "Odszukaj na mapie północne wybrzeże Maroka. Po drugiej stronie cieśniny leży Hiszpania. W pobliżu Cieśniny Gibraltarskiej działa port Tanger Med. Fabryki w okolicy mogą sprowadzać przez niego części i wysyłać gotowe samochody. Przy wyborze miejsca na fabrykę liczą się też połączenia drogowe i kolejowe, dostępność pracowników oraz bliskość dostawców części."
+        }
+      },
+      {
+        "title": {
+          "pl": "Więcej niż sprzedaż surowca"
+        },
+        "body": {
+          "pl": "Maroko dysponuje złożami fosforytów. Do produkcji nawozów z fosforytów potrzebne są zakłady przemysłowe i wykwalifikowani pracownicy. Kraj może więc czerpać dochody zarówno ze złóż, jak i z przetwarzania surowców. Produkcja samochodów pokazuje, jak gospodarka rozwija też inne gałęzie przemysłu."
+        }
+      },
+      {
+        "title": {
+          "pl": "Wniosek złożony na odległość"
+        },
+        "body": {
+          "pl": "Rwanda leży w głębi lądu, we wschodniej Afryce. Rozwija usługi cyfrowe. Za pośrednictwem platformy Irembo można składać wnioski o wybrane dokumenty urzędowe. Dla mieszkańca oznacza to szansę na załatwienie sprawy bez długiej podróży do urzędu. Potrzebuje jednak dostępu do sieci lub punktu, w którym uzyska pomoc."
+        }
+      },
+      {
+        "title": {
+          "pl": "Co warto porównać?"
+        },
+        "body": {
+          "pl": "Odległość od portu ma duże znaczenie dla marokańskiej fabryki wysyłającej tysiące samochodów. Działanie portalu Irembo zależy przede wszystkim od niezawodnych łączy internetowych, dostaw prądu i umiejętności pracowników. W obu przypadkach pojedynczy przykład pokazuje tylko część gospodarki kraju. W Rwandzie nadal ważną rolę odgrywa również rolnictwo."
+        }
+      }
+    ],
+    "questions": [],
+    "sources": [
+      {
+        "label": "EDURANGA · Geografia bez tajemnic, klasa 8",
+        "url": "https://naukazdalna.eduranga.pl/podrecznik/geografia-bez-tajemnic-klasa-8/"
+      },
+      {
+        "label": "OECD · Przemiany gospodarcze Maroka",
+        "url": "https://www.oecd.org/en/publications/oecd-economic-surveys-morocco-2024_80777ea7-en/full-report/component-4.html"
+      },
+      {
+        "label": "Bank Światowy · Usługi cyfrowe w Rwandzie",
+        "url": "https://www.worldbank.org/en/country/rwanda/publication/rwanda-economic-update-leveraging-digital-transformation-for-sustainable-growth"
+      }
+    ]
+  },
+  {
+    "id": "africa-quiz",
+    "region": "africa",
+    "kind": "quiz",
+    "minutes": 3,
+    "book": "III.1–III.3, IV.2–IV.3",
+    "title": {
+      "pl": "Afryka w pięciu pytaniach"
+    },
+    "summary": {
+      "pl": "Połącz afrykańskie krajobrazy z warunkami życia i decyzjami gospodarczymi."
+    },
+    "sections": [],
+    "questions": [
+      {
+        "prompt": {
+          "pl": "W którym krajobrazie Afryki częste i obfite deszcze wymywają składniki mineralne z czerwonych lub żółtych gleb ferralitowych?"
+        },
+        "options": [
+          {
+            "pl": "Na kamienistej pustyni w Algierii"
+          },
+          {
+            "pl": "W wilgotnym lesie Kotliny Konga"
+          },
+          {
+            "pl": "Wśród śródziemnomorskich krzewów Maroka"
+          },
+          {
+            "pl": "Na półsuchym pastwisku w Sahelu"
+          }
+        ],
+        "correct": 1,
+        "why": {
+          "pl": "W lesie równikowym obfite opady sprzyjają wypłukiwaniu części składników. Związki żelaza nadają glebie czerwone i żółte barwy."
+        }
+      },
+      {
+        "prompt": {
+          "pl": "W Sahelu trawy na północnych pastwiskach odrastają po deszczu. Jak może z tego skorzystać rodzina pasterska?"
+        },
+        "options": [
+          {
+            "pl": "Zaczekać z wyjściem na północ do szczytu pory suchej"
+          },
+          {
+            "pl": "Przenieść wypas na teren, gdzie pasza już wyschła"
+          },
+          {
+            "pl": "Czasowo przeprowadzić stado tam, gdzie pojawiła się pasza"
+          },
+          {
+            "pl": "Utrzymywać jednakową liczbę zwierząt przy jednym wodopoju przez cały rok"
+          }
+        ],
+        "correct": 2,
+        "why": {
+          "pl": "Pasterze prowadzą stada tam, gdzie po deszczach odrosła trawa. Dzięki temu inne pastwiska mają czas się odnowić."
+        }
+      },
+      {
+        "prompt": {
+          "pl": "Na targu jest zboże, ale po utracie dochodów wielu rodzin nie stać na jego zakup. Która pomoc bezpośrednio ułatwi im kupno żywności?"
+        },
+        "options": [
+          {
+            "pl": "Bony na żywność dla tych rodzin"
+          },
+          {
+            "pl": "Zakup ciężarówek do przewozu zboża"
+          },
+          {
+            "pl": "Rozbudowa magazynów na następne zbiory"
+          },
+          {
+            "pl": "Pomiar ilości tegorocznych opadów"
+          }
+        ],
+        "correct": 0,
+        "why": {
+          "pl": "Bony zwiększają możliwość zakupu żywności już dostępnej na miejscowym targu."
+        }
+      },
+      {
+        "prompt": {
+          "pl": "Które działanie pomoże chronić zwierzęta na kenijskiej sawannie i zapewni pracę mieszkańcom?"
+        },
+        "options": [
+          {
+            "pl": "Budowa hoteli na szlaku wędrówek zwierząt"
+          },
+          {
+            "pl": "Zezwolenie, by coraz więcej samochodów podjeżdżało do jednego stada"
+          },
+          {
+            "pl": "Sprowadzanie wszystkich pracowników i produktów z zagranicy"
+          },
+          {
+            "pl": "Szkolenie miejscowych przewodników i ograniczenie ruchu aut przy stadach"
+          }
+        ],
+        "correct": 3,
+        "why": {
+          "pl": "Miejscowi przewodnicy zarabiają na oprowadzaniu turystów. Dzięki ograniczeniu ruchu zwierzęta mogą spokojniej żerować."
+        }
+      },
+      {
+        "prompt": {
+          "pl": "Które zdanie poprawnie opisuje gospodarkę Maroka i Rwandy?"
+        },
+        "options": [
+          {
+            "pl": "W Maroku działa portal Irembo, a w Rwandzie leży port Tanger Med."
+          },
+          {
+            "pl": "Maroko produkuje samochody koło Tangeru, a Rwanda rozwija portal Irembo."
+          },
+          {
+            "pl": "W Maroku działa portal Irembo, a w Rwandzie znajdują się montownie samochodów koło Tangeru."
+          },
+          {
+            "pl": "Maroko ma port w Kigali, a Rwanda leży nad Atlantykiem."
+          }
+        ],
+        "correct": 1,
+        "why": {
+          "pl": "Maroko wykorzystuje m.in. bliskość Europy i infrastrukturę portową, a Rwanda rozwija dostęp do usług publicznych przez internet."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "EDURANGA · Geografia bez tajemnic, klasa 8",
+        "url": "https://naukazdalna.eduranga.pl/podrecznik/geografia-bez-tajemnic-klasa-8/"
+      },
+      {
+        "label": "ZPE · Strefy klimatu i roślinności Afryki",
+        "url": "https://zpe.gov.pl/a/afryka---strefowosc-klimatyczna-roslinna-i-glebowa/DaMi72Fls"
+      },
+      {
+        "label": "FAO · Pasterstwo w Afryce Zachodniej i Środkowej",
+        "url": "https://www.fao.org/pastoralist-knowledge-hub/pastoralist-networks/regional-networks/west-and-central-africa/en"
+      },
+      {
+        "label": "Światowy Program Żywnościowy · Sytuacja w środkowym Sahelu",
+        "url": "https://www.wfp.org/emergencies/sahel-emergency"
+      },
+      {
+        "label": "ZPE · Walory turystyczne Kenii",
+        "url": "https://zpe.gov.pl/watek/LPV6e89ez3/122/b/11-walory-turystyczne-kenii/PNoxjcrcw"
+      },
+      {
+        "label": "OECD · Przemiany gospodarcze Maroka",
+        "url": "https://www.oecd.org/en/publications/oecd-economic-surveys-morocco-2024_80777ea7-en/full-report/component-4.html"
+      },
+      {
+        "label": "Bank Światowy · Usługi cyfrowe w Rwandzie",
+        "url": "https://www.worldbank.org/en/country/rwanda/publication/rwanda-economic-update-leveraging-digital-transformation-for-sustainable-growth"
+      }
+    ]
+  },
+  {
+    "id": "west-rockies",
+    "region": "west",
+    "kind": "lesson",
+    "minutes": 3,
+    "book": "V.1",
+    "title": {
+      "pl": "Burza u stóp Gór Skalistych"
+    },
+    "summary": {
+      "pl": "Na wschód od Gór Skalistych otwierają się Wielkie Równiny. Dlaczego właśnie tam często rozwijają się silne burze?"
+    },
+    "sections": [
+      {
+        "title": {
+          "pl": "Otwarta droga przez równiny"
+        },
+        "body": {
+          "pl": "Góry Skaliste należą do Kordylierów i biegną w przybliżeniu z północy na południe. Na wschód od nich leżą Wielkie Równiny. Rozległe, otwarte przestrzenie sprzyjają napływowi ciepłego, wilgotnego powietrza znad Zatoki Meksykańskiej w głąb USA. Może się ono zetknąć z suchym powietrzem znad wyżej położonych terenów na zachodzie lub chłodniejszym powietrzem z północy."
+        }
+      },
+      {
+        "title": {
+          "pl": "Jak powstaje wir w chmurze burzowej?"
+        },
+        "body": {
+          "pl": "Ciepłe, wilgotne powietrze może gwałtownie się unosić. Jeśli kierunek lub prędkość wiatru zmienia się z wysokością, unoszący się w chmurze burzowej strumień powietrza, czyli prąd wstępujący, może zacząć wirować. Czasem rozwija się wir łączący chmurę burzową z powierzchnią ziemi. Wtedy mówimy o tornadzie, czyli trąbie powietrznej."
+        }
+      },
+      {
+        "title": {
+          "pl": "Odczytaj prognozę"
+        },
+        "body": {
+          "pl": "W jednej prognozie wiatr wieje tak samo na wszystkich wysokościach. W drugiej przy ziemi napływa wilgotne powietrze, a wyżej wieje silny wiatr z innego kierunku. Druga sytuacja bardziej sprzyja burzy z wirującym prądem wstępującym. Do powstania tornada potrzebnych jest jednak kilka warunków naraz."
+        }
+      }
+    ],
+    "questions": [],
+    "sources": [
+      {
+        "label": "EDURANGA · Geografia bez tajemnic, klasa 8",
+        "url": "https://naukazdalna.eduranga.pl/podrecznik/geografia-bez-tajemnic-klasa-8/"
+      },
+      {
+        "label": "NOAA · Powstawanie tornad",
+        "url": "https://www.nssl.noaa.gov/education/svrwx101/tornadoes/faq/"
+      },
+      {
+        "label": "Smithsonian · Dlaczego tornada nawiedzają Wielkie Równiny",
+        "url": "https://www.si.edu/Content/SE/Educator%20Guides/Tornado_EdGuide_R5.pdf"
+      },
+      {
+        "label": "National Geographic · Rzeźba Ameryki Północnej",
+        "url": "https://education.nationalgeographic.org/resource/north-america-physical-geography/"
+      }
+    ]
+  },
+  {
+    "id": "west-silicon",
+    "region": "west",
+    "kind": "lecture",
+    "minutes": 5,
+    "book": "V.3",
+    "title": {
+      "pl": "Skąd wzięła się nazwa Dolina Krzemowa?"
+    },
+    "summary": {
+      "pl": "Prześledź drogę od uczelnianego laboratorium w Kalifornii do technologii sprzedawanej na całym świecie."
+    },
+    "sections": [
+      {
+        "title": {
+          "pl": "Dolina na mapie"
+        },
+        "body": {
+          "pl": "Na południe od San Francisco, w rejonie San José, rozwinęło się skupisko firm elektronicznych. Nazwa doliny nawiązuje do krzemu. Jest on półprzewodnikiem wykorzystywanym m.in. do produkcji układów scalonych. Dziś działają tam również firmy tworzące oprogramowanie i świadczące usługi internetowe."
+        }
+      },
+      {
+        "title": {
+          "pl": "Dlaczego firmy powstawały blisko siebie?"
+        },
+        "body": {
+          "pl": "W sąsiedztwie Uniwersytetu Stanforda przedsiębiorcy mieli dostęp do laboratoriów i wykształconych absolwentów. Inżynierowie wykorzystywali w nowych firmach doświadczenie zdobyte w poprzednich. Inwestorzy finansowali obiecujące pomysły, choć część projektów mogła się nie udać. Powstanie jednej firmy ułatwiało tworzenie następnych."
+        }
+      },
+      {
+        "title": {
+          "pl": "Projekt, produkcja, sprzedaż"
+        },
+        "body": {
+          "pl": "Wyobraź sobie układ scalony zaprojektowany w Kalifornii, wyprodukowany przez odrębne przedsiębiorstwo w innym kraju i zamontowany w urządzeniu w jeszcze innym miejscu. Dochody powstają na każdym etapie. Sprzedaż amerykańskiego projektu, licencji lub oprogramowania za granicę może przynosić przychody, nawet gdy gotowy sprzęt wyprodukowano poza USA."
+        }
+      },
+      {
+        "title": {
+          "pl": "Ślad w gospodarce światowej"
+        },
+        "body": {
+          "pl": "Wpływ Stanów Zjednoczonych wykracza poza elektronikę. Amerykańskie przedsiębiorstwa sprzedają za granicę również usługi, produkty przemysłowe i rolne, a ich inwestycje łączą regiony różnych kontynentów. Rozpatrując przykład telefonu, zapytaj oddzielnie, gdzie go zaprojektowano, skąd pochodzą podzespoły i gdzie go zmontowano. Odpowiedzi mogą wskazać trzy różne państwa."
+        }
+      }
+    ],
+    "questions": [],
+    "sources": [
+      {
+        "label": "EDURANGA · Geografia bez tajemnic, klasa 8",
+        "url": "https://naukazdalna.eduranga.pl/podrecznik/geografia-bez-tajemnic-klasa-8/"
+      },
+      {
+        "label": "Uniwersytet Stanforda · Początki Doliny Krzemowej",
+        "url": "https://fsi.stanford.edu/multimedia/making-silicon-valley-1930-1970"
+      },
+      {
+        "label": "Urząd Statystyczny USA · Gdzie pracują specjaliści nowych technologii?",
+        "url": "https://www.census.gov/library/stories/2023/02/where-in-the-united-states-are-the-high-tech-jobs.html"
+      },
+      {
+        "label": "ZPE · Znaczenie USA w gospodarce światowej",
+        "url": "https://zpe.gov.pl/a/lesson-plan-polish/DZzLvgRi9"
+      }
+    ]
+  },
+  {
+    "id": "west-andes",
+    "region": "west",
+    "kind": "lesson",
+    "minutes": 3,
+    "book": "VI.1",
+    "title": {
+      "pl": "Piętra tropikalnych Andów"
+    },
+    "summary": {
+      "pl": "W peruwiańskich Andach można spotkać pola, wysokogórskie trawy i lodowce na tej samej szerokości geograficznej."
+    },
+    "sections": [
+      {
+        "title": {
+          "pl": "Mur nad Pacyfikiem"
+        },
+        "body": {
+          "pl": "Andy ciągną się wzdłuż zachodniego skraju Ameryki Południowej. U wybrzeży Peru oceaniczna płyta Nazca wsuwa się pod płytę południowoamerykańską. Ruch płyt pomaga wyjaśnić zarówno powstanie tak wysokich gór, jak i częste trzęsienia ziemi. Na wschód od Andów teren opada ku rozległym nizinom, m.in. Nizinie Amazonki."
+        }
+      },
+      {
+        "title": {
+          "pl": "Jak krajobraz zmienia się z wysokością?"
+        },
+        "body": {
+          "pl": "Wyobraź sobie wspinaczkę w Peru. Wraz ze wzrostem wysokości temperatura powietrza zazwyczaj spada. Na niższych stanowiskach można uprawiać rośliny potrzebujące więcej ciepła. Wyżej pojawiają się pola odpornych odmian ziemniaków, a jeszcze wyżej górskie pastwiska. W wysokim masywie Huascarán spotyka się nawet lodowce. Taki układ warunków i roślinności to piętrowość."
+        }
+      },
+      {
+        "title": {
+          "pl": "Piętra nie mają jednej granicy"
+        },
+        "body": {
+          "pl": "Dwa pola leżą na tej samej wysokości, ale jedno jest słoneczne i osłonięte, a drugie wystawione na chłodny wiatr. Ta sama roślina może na tych polach rosnąć w różnym tempie. O położeniu granic pięter współdecydują też opady, nasłonecznienie i ukształtowanie stoku."
+        }
+      }
+    ],
+    "questions": [],
+    "sources": [
+      {
+        "label": "EDURANGA · Geografia bez tajemnic, klasa 8",
+        "url": "https://naukazdalna.eduranga.pl/podrecznik/geografia-bez-tajemnic-klasa-8/"
+      },
+      {
+        "label": "USGS · Płyta Nazca i zachodnia krawędź Ameryki Południowej",
+        "url": "https://pubs.usgs.gov/publication/ofr20151031E"
+      },
+      {
+        "label": "UNESCO · Rezerwat biosfery Huascarán",
+        "url": "https://www.unesco.org/en/mab/huascaran"
+      },
+      {
+        "label": "FAO · Rolnictwo na różnych wysokościach w peruwiańskich Andach",
+        "url": "https://www.fao.org/giahs/around-the-world/detail/peru-agriculture/"
+      }
+    ]
+  },
+  {
+    "id": "west-aymara",
+    "region": "west",
+    "kind": "lesson",
+    "minutes": 4,
+    "book": "VI.2",
+    "title": {
+      "pl": "Głosy znad jeziora Titicaca"
+    },
+    "summary": {
+      "pl": "Granica Peru i Boliwii przecina jezioro, ale nie wyznacza granicy języków ani rodzinnych tradycji."
+    },
+    "sections": [
+      {
+        "title": {
+          "pl": "Wspólnota po obu stronach granicy"
+        },
+        "body": {
+          "pl": "W andyjskich regionach Peru, Boliwii i Chile mieszkają m.in. Ajmarowie. W Andach żyją także liczne społeczności posługujące się językami keczua. Określenie „rdzenni mieszkańcy Ameryki Południowej” obejmuje wiele różnych ludów. Ich członkowie mieszkają dziś zarówno na wsi, jak i w miastach."
+        }
+      },
+      {
+        "title": {
+          "pl": "Wiedza zapisana w krajobrazie"
+        },
+        "body": {
+          "pl": "Na peruwiańskich stokach od pokoleń wykorzystuje się tarasy uprawne. Kamienne murki podtrzymują glebę, a bardziej płaską powierzchnię łatwiej uprawiać i nawadniać. Rolnicy dobierają odmiany do wysokości i warunków na konkretnym polu. Ochrona tej wiedzy wymaga osób, które mogą ją stosować i przekazywać młodszym pokoleniom."
+        }
+      },
+      {
+        "title": {
+          "pl": "Kto decyduje, co zachować?"
+        },
+        "body": {
+          "pl": "Gdy w szkole lub urzędzie dominuje inny język niż w domu, młodzi ludzie mają mniej okazji do posługiwania się językiem rodzinnym. Organizacje ajmarskie uczestniczą w dokumentowaniu ustnych opowieści, muzyki i lokalnej wiedzy. Własne nagrania i materiały szkolne pozwalają mieszkańcom współdecydować o tym, czego będą się uczyć następne pokolenia."
+        }
+      }
+    ],
+    "questions": [],
+    "sources": [
+      {
+        "label": "EDURANGA · Geografia bez tajemnic, klasa 8",
+        "url": "https://naukazdalna.eduranga.pl/podrecznik/geografia-bez-tajemnic-klasa-8/"
+      },
+      {
+        "label": "UNESCO · Dziedzictwo społeczności Ajmarów",
+        "url": "https://ich.unesco.org/en/BSP/safeguarding-intangible-cultural-heritage-of-aymara-communities-in-bolivia-chile-and-peru-00299"
+      },
+      {
+        "label": "UNESCO · Tarasy uprawne w peruwiańskich Andach",
+        "url": "https://www.unesco.org/en/virtual-science-museum/voices-water/peru"
+      },
+      {
+        "label": "FAO · Rolnictwo na różnych wysokościach w peruwiańskich Andach",
+        "url": "https://www.fao.org/giahs/around-the-world/detail/peru-agriculture/"
+      }
+    ]
+  },
+  {
+    "id": "west-quiz",
+    "region": "west",
+    "kind": "quiz",
+    "minutes": 3,
+    "book": "V.1, V.3, VI.1–VI.2",
+    "title": {
+      "pl": "Zachód Ameryk w pięciu pytaniach"
+    },
+    "summary": {
+      "pl": "Sprawdź, co łączy Wielkie Równiny z tornadami, jak rolnicy wykorzystują stoki Andów i dlaczego Dolina Krzemowa przyciągała wynalazców."
+    },
+    "sections": [],
+    "questions": [
+      {
+        "prompt": {
+          "pl": "Co ułatwia dopływ wilgotnego powietrza z południa nad Wielkie Równiny?"
+        },
+        "options": [
+          {
+            "pl": "Pas gór ciągnący się w poprzek równin ze wschodu na zachód"
+          },
+          {
+            "pl": "Wysoko położone, zamknięte kotliny w Kordylierach"
+          },
+          {
+            "pl": "Rozległe, otwarte tereny na wschód od Gór Skalistych"
+          },
+          {
+            "pl": "Bliskość chłodnego prądu wzdłuż wybrzeży Kalifornii"
+          }
+        ],
+        "correct": 2,
+        "why": {
+          "pl": "Na wschód od południkowo ułożonych Kordylierów ciepłe, wilgotne powietrze znad Zatoki Meksykańskiej może wędrować daleko na północ."
+        }
+      },
+      {
+        "prompt": {
+          "pl": "Co najbardziej sprzyjało rozwojowi firm technologicznych w Dolinie Krzemowej?"
+        },
+        "options": [
+          {
+            "pl": "Bliskość uczelni, specjalistów i inwestorów"
+          },
+          {
+            "pl": "Bliskość kopalń węgla oraz hut żelaza"
+          },
+          {
+            "pl": "Urodzajne gleby i rozległe tereny rolnicze"
+          },
+          {
+            "pl": "Możliwość transportu towarów rzeką przez całe USA"
+          }
+        ],
+        "correct": 0,
+        "why": {
+          "pl": "Tamtejsze firmy mogły korzystać z wiedzy inżynierów, współpracy badawczej i pieniędzy na rozwijanie nowych pomysłów."
+        }
+      },
+      {
+        "prompt": {
+          "pl": "Co najlepiej tłumaczy obecność lodowców w peruwiańskim masywie Huascarán?"
+        },
+        "options": [
+          {
+            "pl": "Położenie masywu blisko bieguna południowego"
+          },
+          {
+            "pl": "Niewielka ilość światła pod koronami lasu równikowego"
+          },
+          {
+            "pl": "Sezonowe obniżenie temperatury w najniższych dolinach"
+          },
+          {
+            "pl": "Bardzo duża wysokość szczytów nad poziomem morza"
+          }
+        ],
+        "correct": 3,
+        "why": {
+          "pl": "Wysoko w Andach panują znacznie niższe temperatury niż w dolinach na tej samej szerokości geograficznej."
+        }
+      },
+      {
+        "prompt": {
+          "pl": "W jaki sposób tarasy uprawne ułatwiają rolnikom pracę na stromych stokach?"
+        },
+        "options": [
+          {
+            "pl": "Przyspieszają odpływ wody ze stoku."
+          },
+          {
+            "pl": "Ich murki podtrzymują glebę, a na powstałych stopniach łatwiej uprawiać rośliny."
+          },
+          {
+            "pl": "Przenoszą uprawy do cieplejszego piętra klimatycznego."
+          },
+          {
+            "pl": "Zapewniają roślinom tyle samo wody przez cały rok."
+          }
+        ],
+        "correct": 1,
+        "why": {
+          "pl": "Murek tarasu podtrzymuje warstwę gleby, a spłaszczony teren można łatwiej użytkować."
+        }
+      },
+      {
+        "prompt": {
+          "pl": "Który projekt najpełniej wspiera przekazywanie języka ajmara młodszemu pokoleniu?"
+        },
+        "options": [
+          {
+            "pl": "Umieszczenie wyłącznie hiszpańskich nazw na mapie wsi"
+          },
+          {
+            "pl": "Przygotowanie przez przyjezdnych wystawy bez rozmów z mieszkańcami"
+          },
+          {
+            "pl": "Nagrywanie opowieści razem z mieszkańcami w języku ajmara i wykorzystywanie nagrań w szkole"
+          },
+          {
+            "pl": "Przeniesienie zajęć o lokalnej kulturze do odległej stolicy"
+          }
+        ],
+        "correct": 2,
+        "why": {
+          "pl": "Mieszkańcy decydują, które opowieści chcą nagrać. Dzięki nagraniom dzieci mogą słuchać języka ajmara także na lekcjach."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "EDURANGA · Geografia bez tajemnic, klasa 8",
+        "url": "https://naukazdalna.eduranga.pl/podrecznik/geografia-bez-tajemnic-klasa-8/"
+      },
+      {
+        "label": "NOAA · Powstawanie tornad",
+        "url": "https://www.nssl.noaa.gov/education/svrwx101/tornadoes/faq/"
+      },
+      {
+        "label": "Uniwersytet Stanforda · Początki Doliny Krzemowej",
+        "url": "https://fsi.stanford.edu/multimedia/making-silicon-valley-1930-1970"
+      },
+      {
+        "label": "UNESCO · Rezerwat biosfery Huascarán",
+        "url": "https://www.unesco.org/en/mab/huascaran"
+      },
+      {
+        "label": "UNESCO · Tarasy uprawne w peruwiańskich Andach",
+        "url": "https://www.unesco.org/en/virtual-science-museum/voices-water/peru"
+      },
+      {
+        "label": "UNESCO · Dziedzictwo społeczności Ajmarów",
+        "url": "https://ich.unesco.org/en/BSP/safeguarding-intangible-cultural-heritage-of-aymara-communities-in-bolivia-chile-and-peru-00299"
+      }
+    ]
+  },
+  {
+    "id": "east-hurricane",
+    "region": "east",
+    "kind": "lesson",
+    "minutes": 3,
+    "book": "V.1",
+    "title": {
+      "pl": "Jak ocean zasila huragan?"
+    },
+    "summary": {
+      "pl": "Na Atlantyku burze mogą połączyć się w wir o średnicy setek kilometrów. Skąd taki układ czerpie energię?"
+    },
+    "sections": [
+      {
+        "title": {
+          "pl": "Ciepły ocean jako źródło energii"
+        },
+        "body": {
+          "pl": "Z nagrzanej powierzchni oceanu woda intensywnie paruje. Gdy wilgotne powietrze się unosi i ochładza, para wodna skrapla się i uwalnia ciepło. W sprzyjających warunkach skupisko burz może przekształcić się w wirujący układ niskiego ciśnienia, czyli cyklon tropikalny. Na północnym Atlantyku taki cyklon nazywamy huraganem, gdy najsilniejszy wiatr przy powierzchni osiąga średnią prędkość co najmniej 119 km/h w ciągu minuty."
+        }
+      },
+      {
+        "title": {
+          "pl": "Co dociera do wybrzeża?"
+        },
+        "body": {
+          "pl": "Znad Atlantyku i Zatoki Meksykańskiej huragany mogą docierać do wybrzeży USA. Wiatr spycha wody oceanu ku brzegowi i może spowodować znaczny wzrost ich poziomu. Ulewne deszcze mogą też powodować powodzie w głębi lądu. Po wejściu nad ląd układ stopniowo traci dopływ energii z ciepłej wody."
+        }
+      },
+      {
+        "title": {
+          "pl": "Porównaj z tornadem"
+        },
+        "body": {
+          "pl": "Huragan może istnieć wiele dni i obejmować rozległy obszar. Tornado to znacznie węższy wir związany z pojedynczą burzą i sięgający powierzchni ziemi. W centralnej części USA wiele tornad rozwija się nad lądem. Zjawiska mogą nawet wystąpić razem, gdy w burzach na obrzeżach huraganu utworzą się trąby powietrzne."
+        }
+      }
+    ],
+    "questions": [],
+    "sources": [
+      {
+        "label": "EDURANGA · Geografia bez tajemnic, klasa 8",
+        "url": "https://naukazdalna.eduranga.pl/podrecznik/geografia-bez-tajemnic-klasa-8/"
+      },
+      {
+        "label": "NOAA · Jak powstają huragany",
+        "url": "https://www.noaa.gov/education/resource-collections/weather-atmosphere/hurricanes"
+      },
+      {
+        "label": "NASA · Czym tornado różni się od huraganu?",
+        "url": "https://gpm.nasa.gov/resources/faq/what-difference-between-tornado-and-hurricane"
+      }
+    ]
+  },
+  {
+    "id": "east-boswash",
+    "region": "east",
+    "kind": "lesson",
+    "minutes": 3,
+    "book": "V.3",
+    "title": {
+      "pl": "Pociągiem przez BosWash"
+    },
+    "summary": {
+      "pl": "Boston, Nowy Jork, Filadelfia, Baltimore i Waszyngton tworzą na mapie charakterystyczny pas."
+    },
+    "sections": [
+      {
+        "title": {
+          "pl": "Pięć miast i wspólny korytarz"
+        },
+        "body": {
+          "pl": "Wzdłuż północno-wschodniego wybrzeża USA leżą duże aglomeracje. Łączą je drogi i linie kolejowe, którymi mieszkańcy dojeżdżają m.in. do pracy. Ten rozległy zespół określa się jako megalopolis. Nazwa BosWash łączy początek nazwy Bostonu z początkiem angielskiej nazwy Waszyngtonu. Pomiędzy aglomeracjami znajdują się także mniejsze miasta i tereny zielone."
+        }
+      },
+      {
+        "title": {
+          "pl": "Co łączy gospodarkę miast?"
+        },
+        "body": {
+          "pl": "W Nowym Jorku działają giełdy i instytucje finansowe. W rejonie Bostonu uczelnie prowadzą badania, a w Waszyngtonie pracuje administracja federalna. Firmy z tych miast mogą korzystać ze wzajemnych usług, zatrudniać specjalistów z szerszego obszaru i prowadzić interesy z zagranicą. Porty i lotniska łączą region z resztą świata."
+        }
+      },
+      {
+        "title": {
+          "pl": "Jedno miasto czy sieć?"
+        },
+        "body": {
+          "pl": "Wyobraź sobie dzień, w którym główna linia kolejowa łącząca te ośrodki jest nieczynna. Utrudnienia dotyczą pasażerów w kilku stanach, choć każde miasto ma własne władze. Ten przykład pokazuje, jak codzienne podróże łączą odrębne aglomeracje w megalopolis."
+        }
+      }
+    ],
+    "questions": [],
+    "sources": [
+      {
+        "label": "EDURANGA · Geografia bez tajemnic, klasa 8",
+        "url": "https://naukazdalna.eduranga.pl/podrecznik/geografia-bez-tajemnic-klasa-8/"
+      },
+      {
+        "label": "Urząd Statystyczny USA · Mapa północno-wschodniego megalopolis",
+        "url": "https://www.census.gov/content/dam/Census/library/visualizations/2021/demo/megalopolis.pdf"
+      },
+      {
+        "label": "Amtrak · Kolej na północno-wschodnim wybrzeżu USA",
+        "url": "https://www.amtrak.com/northeastregional"
+      },
+      {
+        "label": "ZPE · Znaczenie USA w gospodarce światowej",
+        "url": "https://zpe.gov.pl/a/lesson-plan-polish/DZzLvgRi9"
+      }
+    ]
+  },
+  {
+    "id": "east-amazon",
+    "region": "east",
+    "kind": "lecture",
+    "minutes": 5,
+    "book": "VI.1–VI.2",
+    "title": {
+      "pl": "Gdy droga przecina Amazonię"
+    },
+    "summary": {
+      "pl": "Na zdjęciach satelitarnych ślady wycinki lasu przypominają miejscami rybi szkielet. Co wspólnego ma ten wzór z budową dróg?"
+    },
+    "sections": [
+      {
+        "title": {
+          "pl": "Z Andów do Atlantyku"
+        },
+        "body": {
+          "pl": "Rzeki spływające ze wschodnich stoków Andów zasilają Amazonkę, która płynie na wschód przez rozległą nizinę i uchodzi do Atlantyku w Brazylii. W dolnym biegu wody rzeki co roku zalewają część równiny. Gorący i wilgotny klimat pozwala rosnąć lasom równikowym. W całej Amazonii są też miasta, rzeki żeglowne i od dawna zamieszkane tereny."
+        }
+      },
+      {
+        "title": {
+          "pl": "Skąd się bierze wzór rybiego szkieletu?"
+        },
+        "body": {
+          "pl": "Na zdjęciach satelitarnych części brazylijskiej Amazonii widać główną drogę, od której odchodzą krótsze boczne drogi. Wzdłuż nich powstają działki. Drogami można dojechać do gospodarstw i wywieźć plony. W wielu miejscach las zastępowano pastwiskami dla bydła. W niektórych częściach regionu rozwijają się także wielkoobszarowe uprawy, m.in. soi."
+        }
+      },
+      {
+        "title": {
+          "pl": "Dwa skutki jednego wyrębu"
+        },
+        "body": {
+          "pl": "Właściciel gospodarstwa może powiększyć pastwisko i zwiększyć swoje dochody. Część mieszkańców pobliskiego miasta może znaleźć pracę. Zwierzęta leśne tracą równocześnie część siedlisk. Gdy droga dzieli las, niektórym zwierzętom trudniej przejść z jednej jego części do drugiej. Usuwanie lub spalanie drzew zmniejsza ilość węgla zmagazynowanego w żywych roślinach."
+        }
+      },
+      {
+        "title": {
+          "pl": "Kogo dotyczy decyzja?"
+        },
+        "body": {
+          "pl": "Las i rzeka dostarczają pożywienia wielu rdzennym społecznościom Amazonii. Są też częścią ich terytorium i kultury. Przeprowadzenie drogi przez te tereny może wpływać na łowiska i dostęp do ziemi. Przy planowaniu potrzebne są informacje od samych mieszkańców i poszanowanie ich praw. Badania brazylijskiej Amazonii wskazują, że terytoria rdzennych ludów odgrywają ważną rolę w ochronie lasów."
+        }
+      },
+      {
+        "title": {
+          "pl": "Porównaj dwa warianty"
+        },
+        "body": {
+          "pl": "Rozważ zwiększenie produkcji na już użytkowanym pastwisku albo wycięcie sąsiedniego pasa lasu. Zanim porównasz oba pomysły, ustal, czyj jest teren, ile kosztują inwestycje, jaki będzie wpływ na wodę i kto poniesie skutki zmiany. Sam przewidywany zysk właściciela nie odpowiada na wszystkie te pytania."
+        }
+      }
+    ],
+    "questions": [],
+    "sources": [
+      {
+        "label": "EDURANGA · Geografia bez tajemnic, klasa 8",
+        "url": "https://naukazdalna.eduranga.pl/podrecznik/geografia-bez-tajemnic-klasa-8/"
+      },
+      {
+        "label": "NASA · Woda i osady na równinie zalewowej Amazonki",
+        "url": "https://esrs.jsc.nasa.gov/Collections/EarthObservatory/articles/MuddyWaterandaWideFloodplain.htm"
+      },
+      {
+        "label": "NASA · Ślady wylesiania na zdjęciach satelitarnych",
+        "url": "https://www.nasa.gov/missions/landsat/landsat-top-10-international-deforestation-patterns-in-tropical-rainforests/"
+      },
+      {
+        "label": "WWF · Przyczyny wylesiania w brazylijskiej Amazonii",
+        "url": "https://wwfint.awsassets.panda.org/downloads/deforestation_fronts_factsheet___brazilian_amazon.pdf"
+      },
+      {
+        "label": "Nature Sustainability · Ochrona lasów na terytoriach rdzennych społeczności",
+        "url": "https://www.nature.com/articles/s41893-022-01018-z"
+      }
+    ]
+  },
+  {
+    "id": "east-rio",
+    "region": "east",
+    "kind": "lesson",
+    "minutes": 3,
+    "book": "VI.3",
+    "title": {
+      "pl": "Jak zmienia się fawela?"
+    },
+    "summary": {
+      "pl": "Na przykładzie Rio de Janeiro sprawdź, co dostęp do mieszkania, wody i transportu mówi o mieście."
+    },
+    "sections": [
+      {
+        "title": {
+          "pl": "Dach nad głową blisko pracy"
+        },
+        "body": {
+          "pl": "W szybko rosnącym mieście części rodzin nie stać na kupno ani wynajem mieszkania. Niektóre budują więc domy na terenach o nieuregulowanej własności. Tak powstawały m.in. brazylijskie fawele. W Rio de Janeiro niektóre leżą na zboczach blisko centrum, inne na obrzeżach. Różnią się historią, zabudową i dostępem do usług."
+        }
+      },
+      {
+        "title": {
+          "pl": "Czego nie pokaże panorama?"
+        },
+        "body": {
+          "pl": "Z daleka można zobaczyć zwartą zabudowę, lecz nie sposób ocenić, które domy mają kanalizację, stabilne zaopatrzenie w wodę lub bezpieczny dojazd. Na stromym stoku odprowadzanie wody jest szczególnie ważne podczas ulewy. W tych dzielnicach działają też sklepy i lokalne organizacje, a mieszkańcy podejmują własne inicjatywy."
+        }
+      },
+      {
+        "title": {
+          "pl": "Co zmienia modernizacja?"
+        },
+        "body": {
+          "pl": "W Rio poprawiano warunki życia w istniejących dzielnicach, m.in. budując kanalizację, systemy odprowadzania deszczówki i drogi. Efekty można ocenić, sprawdzając, ile domów podłączono do kanalizacji lub jak zmienił się czas dojazdu do szkoły. Warto zapytać mieszkańców, które zmiany są najpilniejsze i czy nowa infrastruktura będzie później utrzymywana."
+        }
+      }
+    ],
+    "questions": [],
+    "sources": [
+      {
+        "label": "EDURANGA · Geografia bez tajemnic, klasa 8",
+        "url": "https://naukazdalna.eduranga.pl/podrecznik/geografia-bez-tajemnic-klasa-8/"
+      },
+      {
+        "label": "IBGE · Jak brazylijski urząd statystyczny opisuje fawele",
+        "url": "https://www.ibge.gov.br/en/geosciences/territorial-organization/territorial-typologies/17553-favelas-and-poor-urban-communities.html"
+      },
+      {
+        "label": "Międzyamerykański Bank Rozwoju · Modernizacja dzielnic Rio de Janeiro",
+        "url": "https://publications.iadb.org/en/bairro-ten-years-later"
+      }
+    ]
+  },
+  {
+    "id": "east-quiz",
+    "region": "east",
+    "kind": "quiz",
+    "minutes": 3,
+    "book": "V.1, V.3, VI.1–VI.3",
+    "title": {
+      "pl": "Wschód Ameryk w pięciu pytaniach"
+    },
+    "summary": {
+      "pl": "Rozpoznaj cyklon, megalopolis i ślady zmian widoczne na brzegu Atlantyku oraz w głębi lądu."
+    },
+    "sections": [],
+    "questions": [
+      {
+        "prompt": {
+          "pl": "Na zdjęciach z kilku dni widać rozległy wir burzowy nad ciepłym Atlantykiem. Po wejściu nad ląd stopniowo słabnie. Co najlepiej pasuje do opisu?"
+        },
+        "options": [
+          {
+            "pl": "Wąskie tornado nad równiną"
+          },
+          {
+            "pl": "Bryza morska"
+          },
+          {
+            "pl": "Mgła przybrzeżna"
+          },
+          {
+            "pl": "Cyklon tropikalny"
+          }
+        ],
+        "correct": 3,
+        "why": {
+          "pl": "Cyklon tropikalny czerpie energię z ciepłych wód oceanu. Na północnym Atlantyku może rozwinąć się w huragan. O tym, czy już jest huraganem, decyduje prędkość wiejącego w nim wiatru."
+        }
+      },
+      {
+        "prompt": {
+          "pl": "Co sprawia, że pas od Bostonu po Waszyngton można nazwać megalopolis?"
+        },
+        "options": [
+          {
+            "pl": "Każda miejscowość ma taką samą liczbę ludności."
+          },
+          {
+            "pl": "Aglomeracje mają odrębne centra, ale ściśle współpracują gospodarczo i są połączone siecią transportową."
+          },
+          {
+            "pl": "Wszystkim miastom nadano wspólne prawa miejskie."
+          },
+          {
+            "pl": "Każdy ośrodek specjalizuje się w tej samej gałęzi przemysłu."
+          }
+        ],
+        "correct": 1,
+        "why": {
+          "pl": "Megalopolis to duży zespół powiązanych aglomeracji. Mogą zachować odrębne władze i różne funkcje."
+        }
+      },
+      {
+        "prompt": {
+          "pl": "Dlaczego na zdjęciu satelitarnym Amazonii widać pasy wylesień rozchodzące się od głównej drogi?"
+        },
+        "options": [
+          {
+            "pl": "Rzeka pozostawia starorzecza w swojej dolinie."
+          },
+          {
+            "pl": "Na stromym stoku roślinność układa się piętrowo."
+          },
+          {
+            "pl": "Wzdłuż bocznych dróg powstają pola i pastwiska."
+          },
+          {
+            "pl": "Po obu stronach równika pory roku przypadają w innym czasie."
+          }
+        ],
+        "correct": 2,
+        "why": {
+          "pl": "Nowe odgałęzienia drogi ułatwiają dotarcie do kolejnych działek i transport płodów rolnych."
+        }
+      },
+      {
+        "prompt": {
+          "pl": "Przez ziemie rdzennej społeczności w Amazonii zaplanowano drogę. Czego potrzeba, by uwzględnić potrzeby i prawa mieszkańców?"
+        },
+        "options": [
+          {
+            "pl": "Rozmowy z mieszkańcami o prawach do ziemi, łowiskach i przewidywanych skutkach"
+          },
+          {
+            "pl": "Wyłącznie pomiaru długości trasy"
+          },
+          {
+            "pl": "Ustalenia ceny gruntów tylko z inwestorem"
+          },
+          {
+            "pl": "Oszacowania jedynie czasu podróży z najbliższego miasta"
+          }
+        ],
+        "correct": 0,
+        "why": {
+          "pl": "Mieszkańcy wiedzą, gdzie łowią ryby i jak korzystają z lasu. Ta wiedza i ich prawa do ziemi mają znaczenie przy wyborze przebiegu drogi."
+        }
+      },
+      {
+        "prompt": {
+          "pl": "Jak ocenisz, czy projekt w faweli poprawił warunki sanitarne?"
+        },
+        "options": [
+          {
+            "pl": "Porównasz liczbę kursów autobusu do centrum."
+          },
+          {
+            "pl": "Sprawdzisz, czy skrócił się czas dojazdu do szkoły."
+          },
+          {
+            "pl": "Policzysz nowo otwarte sklepy w dzielnicy."
+          },
+          {
+            "pl": "Porównasz udział domów ze sprawną kanalizacją przed pracami i po ich zakończeniu."
+          }
+        ],
+        "correct": 3,
+        "why": {
+          "pl": "Odsetek domów podłączonych do sprawnej kanalizacji jest mierzalnym wskaźnikiem warunków sanitarnych. Można go porównać przed modernizacją i po niej."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "EDURANGA · Geografia bez tajemnic, klasa 8",
+        "url": "https://naukazdalna.eduranga.pl/podrecznik/geografia-bez-tajemnic-klasa-8/"
+      },
+      {
+        "label": "NOAA · Jak powstają huragany",
+        "url": "https://www.noaa.gov/education/resource-collections/weather-atmosphere/hurricanes"
+      },
+      {
+        "label": "Urząd Statystyczny USA · Mapa północno-wschodniego megalopolis",
+        "url": "https://www.census.gov/content/dam/Census/library/visualizations/2021/demo/megalopolis.pdf"
+      },
+      {
+        "label": "NASA · Ślady wylesiania na zdjęciach satelitarnych",
+        "url": "https://www.nasa.gov/missions/landsat/landsat-top-10-international-deforestation-patterns-in-tropical-rainforests/"
+      },
+      {
+        "label": "Nature Sustainability · Ochrona lasów na terytoriach rdzennych społeczności",
+        "url": "https://www.nature.com/articles/s41893-022-01018-z"
+      },
+      {
+        "label": "IBGE · Jak brazylijski urząd statystyczny opisuje fawele",
+        "url": "https://www.ibge.gov.br/en/geosciences/territorial-organization/territorial-typologies/17553-favelas-and-poor-urban-communities.html"
+      },
+      {
+        "label": "Międzyamerykański Bank Rozwoju · Modernizacja dzielnic Rio de Janeiro",
+        "url": "https://publications.iadb.org/en/bairro-ten-years-later"
+      }
+    ]
+  }
+]
