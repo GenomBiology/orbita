@@ -1,0 +1,29 @@
+[
+  {
+    "file": "sahara.webp",
+    "title": "Erg Chebbi in the evening light",
+    "author": "Thomas Fuhrmann (SnowmanStudios)",
+    "source": "https://commons.wikimedia.org/wiki/File:Erg_Chebbi_in_the_evening_light.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Cropped, resized and converted to WebP."
+  },
+  {
+    "file": "andes.webp",
+    "title": "Los Glaciares – Fitz Roy 005",
+    "author": "Bastian Greshake Tzovaras (Gedankenstuecke)",
+    "source": "https://commons.wikimedia.org/wiki/File:Los_Glaciares_-_Fitz_Roy_005.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Cropped, resized and converted to WebP."
+  },
+  {
+    "file": "amazon.webp",
+    "title": "Amazon CIAT (3)",
+    "author": "Neil Palmer / CIAT",
+    "source": "https://commons.wikimedia.org/wiki/File:Amazon_CIAT_(3).jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "changes": "Cropped, resized and converted to WebP."
+  }
+]
